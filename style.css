@@ -1,0 +1,92 @@
+body {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    margin: auto;
+    background-color: black;
+    flex-direction: column;
+    width: 820px;
+    height: 100%;
+    gap: 10px;
+
+}
+
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    color: rgb(200, 255, 0); 
+    padding-left: 300px;
+    padding-right: 300px;
+}
+
+#calculator_main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+    height: 1100px;
+    width: 800px;
+    border: solid;
+    border-color: white;
+    background-color: gray;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+#calculator_result{
+    display: flex;
+    gap: 0px;
+    height: 150px;
+    width: 750px;
+    border: solid;
+    background-color: lightgray;
+    border-radius: 15px;
+    margin: 10px;
+}
+
+#calculator_clear{
+    display: flex;
+    justify-content: space-between;
+    height: 150px;
+    width: 750px;
+    gap: 10px;
+    margin: 10px;
+}
+
+#calculator_numbers{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 750px;
+    gap: 10px;
+}
+
+.clearButton{
+    background-color: pink;
+    border-radius: 15px;
+    width: 370px;
+    padding: 10px;
+    font-size: xx-large;
+    border: solid;
+}
+
+.numberButton{
+    background-color: lightgray;
+    border-radius: 15px;
+    border: solid;
+    width: 175px;
+    height: 175px;
+    padding: 10px;
+    font-size: xx-large;
+}
+
+#footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(200, 255, 0); 
+    font-size: 15px;
+    padding: 10px;
+}
