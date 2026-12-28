@@ -124,6 +124,7 @@ function handleOperatorButton(eventKey) {
     ) {
       topResultElement.textContent =
         topResultElement.textContent +
+        "\u00A0" +
         bottomResultElement.textContent +
         "\u00A0" +
         "=";
